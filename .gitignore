@@ -1,0 +1,42 @@
+# 内核模块编译产物
+*.o
+*.ko
+*.ko.*
+*.mod
+*.mod.c
+*.mod.o
+.*.cmd
+.*.o.cmd
+.*.ko.cmd
+.*.mod.cmd
+.*.mod.o.cmd
+Module.symvers
+modules.order
+Module.markers
+.tmp_versions/
+
+# 用户态可执行文件（由 Makefile 生成，勿提交）
+check_uintr_support
+uintr_user_test
+comprehensive_uintr_test
+
+# 图表与测试输出
+*.csv
+results.csv
+*.png
+
+# 临时文件
+*.tmp
+.cache/
+
+# IDE / 本地工具
+.cursor/
+
+# 编辑器备份
+*~
+.*.swp
+.*.swo
+
+# 调试转储
+core
+*.core
